@@ -1,0 +1,5 @@
+{
+  "alice": { "age": 25, "email": "alice@example.com" },
+  "bob": { "age": 30, "email": "bob@example.com" },
+  "georgi ": { "age": "22", "email": "gogo@gmail.com" }
+}
