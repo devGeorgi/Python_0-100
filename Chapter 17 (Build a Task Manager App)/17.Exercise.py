@@ -1,6 +1,7 @@
 import json
 import os 
 
+# Creating the User and Task classes
 class User():
     def __init__(self, name, email):
         self.name = name
@@ -34,6 +35,7 @@ class Task():
             "due_date": self.due_date
         }
 
+# Function to load JSON files
 def load_json_file(path):
     if not os.path.exists(path) or os.path.getsize(path) == 0:
         return []
@@ -43,6 +45,7 @@ def load_json_file(path):
 users = [User.from_dict(u) for u in load_json_file("Chapter 17 (Build a Task Manager App)/users.json")]
 tasks = [Task.from_dict(u) for u in load_json_file("Chapter 17 (Build a Task Manager App)/tasks.json")]
 
+# Starting the main menu
 ask = input(f"To which menu would you like to go?\n1. Task Manager\n2. User Manager\n3. Exit\n")
 
 while ask != "3":
