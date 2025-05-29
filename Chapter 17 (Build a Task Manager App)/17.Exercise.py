@@ -41,7 +41,8 @@ def load_json_file(path):
         return []
     with open(path, "r") as f:
         return json.load(f)
-
+    
+# Load users and tasks
 users = [User.from_dict(u) for u in load_json_file("Chapter 17 (Build a Task Manager App)/users.json")]
 tasks = [Task.from_dict(u) for u in load_json_file("Chapter 17 (Build a Task Manager App)/tasks.json")]
 
