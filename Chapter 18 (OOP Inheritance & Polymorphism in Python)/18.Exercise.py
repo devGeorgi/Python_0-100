@@ -156,13 +156,4 @@ while ask != "3":
         print("Invalid option. Please try again.")
 
     ask = input(f"To which menu would you like to go?\n1. Task Manager\n2. User Manager\n3. Exit\n")
-
-
-
-
-
-
-
-
-
-
+    
