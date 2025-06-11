@@ -130,7 +130,7 @@ elif current_user_obj and current_user_obj.type == "user":
             user_tasks_found = False
             for t in tasks:
                 if t.assigned_user.lower() == current_user.name.lower():
-                    print(f"{t.title} is {'compleated' if t.status else 'in progress'}")
+                    print(f"{t.title} is {'completed' if t.status else 'in progress'}")
                     user_tasks_found = True
             if not user_tasks_found:
                 print("You have no tasks assigned.")
