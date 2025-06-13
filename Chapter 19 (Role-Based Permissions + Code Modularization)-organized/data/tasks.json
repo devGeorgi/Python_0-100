@@ -1,16 +1,1 @@
-[
-  {
-    "title": "programing",
-    "description": "I have to program",
-    "assigned_user": "georgi",
-    "status": true,
-    "due_date": "2025"
-  },
-  {
-    "title": "Cs",
-    "description": "I must rank up",
-    "assigned_user": "henri",
-    "status": true,
-    "due_date": "15-09-2025"
-  }
-]
+[{"title": "programing", "description": "I have to program", "assigned_user": "georgi", "status": true, "due_date": "2025"}, {"title": "Cs", "description": "I must rank up", "assigned_user": "henri", "status": true, "due_date": "15-09-2025"}, {"title": "GUI testing", "description": "I have to test if the GUI works fine", "assigned_user": "georgi", "status": true, "due_date": "14-07-2025"}, {"title": "test", "description": "test", "assigned_user": "georgi", "status": false, "due_date": "test"}, {"title": "Being lazy", "description": "Very lazy", "assigned_user": "adri", "status": true, "due_date": "13-06-2025"}]

@@ -1,7 +1,7 @@
 [
-  { "type": "admin", "name": "georgi", "email": "alice@example.com" },
-  { "type": "user", "name": "henri", "email": "bob@example.com" },
-  { "type": "admin", "name": "adri", "email": "charlie@example.com" },
-  { "type": "user", "name": "sophia", "email": "diana@example.com" },
+  { "type": "admin", "name": "georgi", "email": "gogo@test.com" },
+  { "type": "user", "name": "henri", "email": "henri@test.com" },
+  { "type": "admin", "name": "adri", "email": "adri@test.com" },
+  { "type": "user", "name": "sophia", "email": "sophia@test.com" },
   { "type": "admin", "name": "test", "email": "test@test.test" }
 ]
